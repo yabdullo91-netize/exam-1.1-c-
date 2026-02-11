@@ -19,7 +19,7 @@ using System.ComponentModel;
 //task2---------------------------------------------------
 // int n = Convert.ToInt32(Console.ReadLine());
 // int[] arr =new int[n];
-// for (int i = 0; i < n; i++)
+// for (int i = 0; i < n; i++)a
 // {
 //     arr[i]=Convert.ToInt32(Console.ReadLine());
 // }
