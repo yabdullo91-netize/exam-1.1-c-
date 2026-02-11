@@ -104,7 +104,9 @@ using System.ComponentModel;
 // void IncrementArrayElements(ref int[] arr, ref int n)
 // {
 //     for (int i = 0; i < arr.Length; i++)
+//{
 //     arr[i] += n;
+//}
 // }
 // int a = Convert.ToInt32(Console.ReadLine());
 // int[] arr = new int[a];
